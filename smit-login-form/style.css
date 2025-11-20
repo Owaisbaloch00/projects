@@ -1,0 +1,69 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+   display: flex;
+    align-items: center;
+    justify-content: center;
+background: skyblue;
+
+}
+.main{
+    max-width: 400px;
+     min-width: 200px;
+   text-align: center;
+     margin-top: 10%;
+     width: 400px;
+     padding: 20px;
+     background-color: white;
+     height: 400px;
+     border-radius: 0 15% 0 15%;
+     box-shadow: 5px 7px 5px 7px rgb(187, 183, 183);
+}
+form{
+    margin-top: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 10px;
+}
+input{
+    padding: 5px;
+    width: 250px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+   
+}
+
+button{
+    padding: 10px;
+    width: 120px;
+    background-color: #1877F2;
+    color: white;
+    border: none;
+}
+p,h1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* }sign up */
+.main1{
+   
+   text-align: center;
+     margin-top: 5%;
+     width: 400px;
+     max-width: 400px;
+     min-width: 200px;
+     padding: 20px;
+     background-color: white;
+     height: 500px;
+     border-radius: 0 20% 0 20%;
+     box-shadow: 5px 7px 5px 7px rgb(187, 183, 183);
+}

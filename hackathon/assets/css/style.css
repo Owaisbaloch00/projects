@@ -1,0 +1,165 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav-bar{
+    padding: 10px 5%;
+    width: 100%;
+   background-color: #000000;
+}
+.nav{
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-logo{
+    width: 150px;
+}
+.nav-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+.nav-menu{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+}
+.nav-link{
+      color: #ffffff;
+      font-size: 18px;
+      font-family: Arial, Helvetica, sans-serif;
+      text-decoration: none;
+}
+.nav-bar-btns{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.b1{
+   width: 170px;
+   padding: 20px;
+   background: transparent;
+   border-radius: 50px;
+   border: 1px solid #ffffff;
+   color: #ffffff;
+}
+.b2{
+    width: 180px;
+    background-color: #ed1c24;
+}
+.b2 i{
+    width: 30px;
+    margin-left: 2px;
+    padding: 5px;
+    border-radius: 50px;
+    color: #000000;
+    background-color: #ffffff;
+}
+/* banner */
+.welcome-sec{
+    padding-top: 20px;
+    background-color: #000000;
+}
+.welcome-content{
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+       color: #ffffff;
+}
+.welcome-cards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.card{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border: none !important;
+    background-color: #000000;
+   
+}
+.card span{
+    border: none !important;
+    background-color: #ffffff;
+   
+}
+.welcome-btn{
+ color:#ffffff;
+    background-color:  #000000;
+     border-radius: 50px;
+   border: 1px solid #ffffff;
+   padding: 10px;
+   
+}
+.franch-sec{
+    
+    background-color: #0f0f0f;
+}
+.franchies{
+    padding-top: 40px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: space-between;
+color: #ffffff;
+gap: 10px;
+background: url("../img/bg.webp");
+background-repeat: no-repeat;
+background-position: right;
+
+}
+.islamabad{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 10px;
+    padding-bottom: 40px;
+}
+.islam-content{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.color{
+    color: #ed1c24;
+    font-size: 18px;
+}
+.islam-btn{
+ color:#ffffff;
+    background-color: transparent;
+     border-radius: 50px;
+   border: 1px solid #ffffff;
+   padding: 10px;
+   
+}
+.express-sec{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #0f0f0f;
+    color: #ffffff;
+}
+.cards{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}

@@ -1,0 +1,103 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+.container{
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.main{
+    padding: 20px;
+    display: flex;
+    /* align-items: center; */
+    flex-direction: column;
+    gap: 20px;
+    /* justify-content; */
+    border-radius: 20px;
+    width: 400px;
+  
+    height: auto;
+    background-color: white;
+    box-shadow: 2px 4px 2px 4px rgb(238, 231, 231) ;
+}
+.head{
+    text-align: center;
+    /* line-height: 2; */
+    font-family: Arial;
+    font-size: 40px;
+    color: #111fff;
+    padding: 20px;
+}
+.input-bar{
+     border-radius: 8px;
+    width: 350px;
+   
+    /* height: 45px; */
+    padding: 10px;
+    border: 1px solid  rgb(238, 231, 231);
+}
+input{
+    border: none;
+    outline: none;
+}
+input[type="text"]{
+    width: 240px;
+    
+    /* height: 40px; */
+    font-size: 18px;
+      border-radius: 10px;
+    font-family: Arial;
+    background: transparent;
+}
+input[type="text"]:active{
+    background: transparent;
+}
+input[type="submit"]{
+     border-radius: 8px;
+     border: none;
+     outline: none;
+    width: 80px;
+   
+    font-size: 15px;
+    /* height: 43px; */
+     font-family: Arial;
+     padding: 10px;
+    background-color: #111fff;
+    color: white;
+    cursor: pointer;
+}
+ul li{
+    background-color: white;
+    list-style: none;
+    font-size: 18px;
+    user-select: none;
+    padding: 10px;
+    cursor: pointer;
+    position: relative;
+}
+ul li span{
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: #555;
+    line-height: 40px;
+    text-align: center;
+}
+ul li span:hover{
+    background-color: #edeef0;
+}
+@media only allscreen and(max-width:475px){
+    .container{
+        flex-wrap: wrap;
+        width: 475px;
+    }
+  
+}

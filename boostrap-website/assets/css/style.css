@@ -1,0 +1,221 @@
+@font-face {
+    font-family:montserrat ;
+    src: url("../font/Montserrat-VariableFont_wght.ttf");
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: montserrat;
+}
+::-webkit-scrollbar{
+    scroll-behavior: smooth;
+}
+aside {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 100vh;
+  background: #111827;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.side-logo{
+    text-transform: uppercase;
+    text-decoration: none;
+    color: white;
+    position: relative;
+    font-family: montserrat;
+  
+}
+.side-logo ::after{
+    content: "";
+    position: absolute;
+    top: 10;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 0;
+    height: 4px;
+    background: linear-gradient(to left,#ee5e3b,#007873);
+ 
+    transition: all 1s ease-in-out;
+    z-index: -1;
+}
+.side-logo:hover ::after{
+  width:100% ;
+  color: #007873;
+}
+.side-logo:hover {
+ transition: all 1s ease-in-out;
+  color: #ee5e3b;
+}
+.side-menu{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    list-style: none;
+    gap: 40px;
+    text-align: center;
+}
+.side-link{
+    color: rgb(224, 221, 221);
+    text-decoration: none;
+       font-family: montserrat;
+       font-size: 20px;
+}
+.side-link:hover {
+ transition: all 1s ease-in-out;
+ background-color:#007873 ;
+  color:#ee5e3b ;
+  padding: 20px;
+  border-radius: 10px;
+}
+.side-foot{
+    text-align: center;
+     font-family: montserrat;
+       font-size: 20px;
+}
+/* banner */
+section{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+    padding: 20px;
+}
+.banner{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 40px;
+    height: 600px;
+    width: 100%;
+}
+
+.banner-content{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.banner-heading{
+    font-size: 36px;
+    font-family: montserrat;
+    font-weight: 800;
+}
+.banner-heading span{
+    color: #ee5e3b;
+}
+.banner-detail{
+    color: #495057;
+    font-family: montserrat;
+    font-size: 18px;
+}
+.banner-btn{
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+    font-family: montserrat;
+    border: none;
+    border-radius: 20px;
+}
+.banner-btn:hover{
+    transition: all 1s ease-in-out;
+ background-color:#007873 ;
+   color: #ee5e3b;
+}
+.banner-img{
+    width: 400px;
+}
+.bann-img{
+    width: 100%;
+}
+
+/* choose */
+
+.choose{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: right;
+    /* height: 600px; */
+    width: 100%;
+}
+.choose-content{
+    display: flex;
+    flex-direction: column;
+    justify-content:right;
+    text-align: center;
+    gap: 40px;
+ width: 700px;
+    padding: 20px;
+}
+.choose-headig{
+    font-size: 32px;
+    font-weight: 800;
+    font-family: montserrat;
+}
+.choose-detail{
+    font-size: 18px;
+    line-height: 1.5;
+    color: #495057;
+}
+/* about */
+.about{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: right;
+    height: 600px;
+    width: 100%;
+}
+.about-content{
+    padding: 20px;
+    display: flex;
+         align-items: center;
+         justify-content: right;
+         /* text-align: center; */
+         width: 100%;
+}
+.about-detail{
+    padding: 20px;
+    width: 550px;
+}
+.about-desc{
+    font-size: 18px;
+    line-height: 1.7;
+    font-weight: 500;
+    color: #495057;
+}
+.heading{
+    padding: 20px;
+    font-size: 40px;
+    font-family: montserrat;
+  color: #464D65;
+    text-decoration: none;
+    background: linear-gradient(to bottom,#007873  0%, #ee5e3b 100%);
+    background-size: 100% 0%;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    transition: background-size 0.4s ease-in-out, color 0.3s ease;
+    border-radius: 8px;
+}
+
+.heading:hover {
+    background-size: 100% 100%; 
+    color: white; 
+}
+.about-image{
+  width: 400px;
+}
+.about-img{
+    width: 100%;
+}
+/* portfolio */
+
